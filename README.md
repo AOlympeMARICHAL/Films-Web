@@ -8,3 +8,6 @@ Il s'agit d'une application Web de gestionnaire de films utilisant Symfony 7.4 e
 
 ## 1. Télécharger le projet
 Il est possible de le télécharger en 
+
+## 2. Installer Vendor
+Vendor étant assez lourd, il faut le télécharger de votre coté.
